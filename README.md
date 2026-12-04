@@ -80,66 +80,70 @@ Agents: run `npx rea-agents setup` only with the user's go-ahead, and let the us
 
 ## What's inside
 
+Each skill name opens the copy included here. The source column links to the upstream skill where known.
+
 ### Coding workflow (Superpowers)
-| Skill | Use it for |
-|---|---|
-| using-superpowers | Teaches the agent to check for a skill before every task |
-| brainstorming | Turn an idea into a design before writing code |
-| writing-plans | Break a design into a step-by-step plan |
-| executing-plans | Work through a plan yourself, step by step |
-| subagent-driven-development | Hand plan steps to subagents and review each one |
-| dispatching-parallel-agents | Run independent tasks at the same time |
-| test-driven-development | Write the failing test first, then the code |
-| systematic-debugging | Find the root cause before fixing a bug |
-| verification-before-completion | Run the checks before saying "done" |
-| requesting-code-review / receiving-code-review | Ask for a review, and handle feedback without blindly agreeing |
-| using-git-worktrees | Isolated branches for feature work |
-| finishing-a-development-branch | Merge, PR, or clean up when the work is done |
-| writing-skills | Write and test your own skills |
-| diagnosing-superpowers | Figure out why a session went off the rails |
+| Skill | Use it for | Source |
+|---|---|---|
+| [`using-superpowers`](skills/using-superpowers/SKILL.md) | Teaches the agent to check for a skill before every task | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/using-superpowers) |
+| [`brainstorming`](skills/brainstorming/SKILL.md) | Turn an idea into a design before writing code | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/brainstorming) |
+| [`writing-plans`](skills/writing-plans/SKILL.md) | Break a design into a step-by-step plan | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/writing-plans) |
+| [`executing-plans`](skills/executing-plans/SKILL.md) | Work through a plan yourself, step by step | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/executing-plans) |
+| [`subagent-driven-development`](skills/subagent-driven-development/SKILL.md) | Hand plan steps to subagents and review each one | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development) |
+| [`dispatching-parallel-agents`](skills/dispatching-parallel-agents/SKILL.md) | Run independent tasks at the same time | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents) |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Write the failing test first, then the code | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) |
+| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Find the root cause before fixing a bug | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging) |
+| [`verification-before-completion`](skills/verification-before-completion/SKILL.md) | Run the checks before saying "done" | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) |
+| [`requesting-code-review`](skills/requesting-code-review/SKILL.md) | Ask for a review with enough context for a reviewer | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/requesting-code-review) |
+| [`receiving-code-review`](skills/receiving-code-review/SKILL.md) | Evaluate feedback before acting on it | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review) |
+| [`using-git-worktrees`](skills/using-git-worktrees/SKILL.md) | Isolated branches for feature work | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) |
+| [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Merge, PR, or clean up when the work is done | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch) |
+| [`writing-skills`](skills/writing-skills/SKILL.md) | Write and test your own skills | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/writing-skills) |
+| [`diagnosing-superpowers`](skills/diagnosing-superpowers/SKILL.md) | Figure out why a session went off the rails | [Jesse Vincent · Superpowers](https://github.com/obra/superpowers/tree/main/skills/diagnosing-superpowers) |
 
 ### Keep code simple (Ponytail)
-| Skill | Use it for |
-|---|---|
-| ponytail | The simplest solution that works: no extra abstractions or dependencies |
-| ponytail-review / ponytail-audit / ponytail-debt | Find over-engineering in a diff or a whole codebase |
-| ponytail-gain / ponytail-help | Measure the savings; list the commands |
+| Skill | Use it for | Source |
+|---|---|---|
+| [`ponytail`](skills/ponytail/SKILL.md) | The simplest solution that works: no extra abstractions or dependencies | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail) |
+| [`ponytail-review`](skills/ponytail-review/SKILL.md) | Review a change for correctness and unnecessary complexity | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-review) |
+| [`ponytail-audit`](skills/ponytail-audit/SKILL.md) | Audit a whole repository for problems and simplification opportunities | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit) |
+| [`ponytail-debt`](skills/ponytail-debt/SKILL.md) | List shortcuts recorded in the code | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt) |
+| [`ponytail-gain`](skills/ponytail-gain/SKILL.md) | See Ponytail’s benchmark results | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain) |
+| [`ponytail-help`](skills/ponytail-help/SKILL.md) | See the available Ponytail commands and modes | [Dietrich Gebert · Ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help) |
 
 ### Design and frontend
-| Skill | Use it for |
-|---|---|
-| impeccable | Design, critique, audit and polish any UI |
-| frontend-design | A distinctive look instead of a generic template |
-| better-ui | Exact values for radius, shadows, icons and motion |
-| animate | Build an animation that feels right |
-| design-hillclimb | Screenshot, grade and improve a UI in measured rounds |
-| webapp-testing | Test a local web app with Playwright |
+| Skill | Use it for | Source |
+|---|---|---|
+| [`impeccable`](skills/impeccable/SKILL.md) | Design, critique, audit and polish any UI | [Paul Bakaus](https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable) |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | A distinctive look instead of a generic template | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |
+| [`better-ui`](skills/better-ui/SKILL.md) | Exact values for radius, shadows, icons and motion | [Jakub Krehel](https://github.com/jakubkrehel/skills/tree/main/skills/better-ui) |
+| [`animate`](skills/animate/SKILL.md) | Build an animation that feels right | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/animate) |
+| [`design-hillclimb`](skills/design-hillclimb/SKILL.md) | Screenshot, grade and improve a UI in measured rounds | Made for personal use |
+| [`webapp-testing`](skills/webapp-testing/SKILL.md) | Test a local web app with Playwright | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) |
 
 ### Study, writing and planning
-| Skill | Use it for |
-|---|---|
-| interactive-math-tutor | Step-by-step tutoring in any subject, practice on paper, mock exams, tracking weak spots |
-| ste | Rewrite a confusing explanation in clear, plain technical English |
-| doc-coauthoring | Write specs, proposals and docs together, section by section |
-| interview | Get interviewed in depth to turn an idea into a detailed spec |
-| relentless-goal | Keep working on a long goal until it is actually finished and verified |
-| life-audit-interview | A guided interview over a few sittings to sort out goals and direction |
+| Skill | Use it for | Source |
+|---|---|---|
+| [`interactive-math-tutor`](skills/interactive-math-tutor/SKILL.md) | Step-by-step tutoring in any subject, practice on paper, mock exams, tracking weak spots | Made for personal use · [Related version in Study Skills](https://github.com/lflowers01/study-skills/tree/main/skills/interactive-math-tutor) |
+| [`ste`](skills/ste/SKILL.md) | Rewrite a confusing explanation in clear, plain technical English | [spheritual/yeschef](https://github.com/spheritual/yeschef/tree/main/.claude/skills/ste) |
+| [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
+| [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
+| [`relentless-goal`](skills/relentless-goal/SKILL.md) | Keep working on a long goal until it is actually finished and verified | Made for personal use |
+| [`life-audit-interview`](skills/life-audit-interview/SKILL.md) | A guided interview over a few sittings to sort out goals and direction | Made for personal use |
 
 ### Build your own tools
-| Skill | Use it for |
-|---|---|
-| skill-creator | Create, test and improve skills |
-| mcp-builder | Build an MCP server that connects an agent to an API |
-| reverse-engineer-anything | Take apart apps, binaries, firmware and web pages to see how they work. Needs the [REA](https://github.com/morluto/rea) MCP server installed first |
+| Skill | Use it for | Source |
+|---|---|---|
+| [`skill-creator`](skills/skill-creator/SKILL.md) | Create, test and improve skills | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/skill-creator) |
+| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Build an MCP server that connects an agent to an API | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) |
+| [`reverse-engineer-anything`](skills/reverse-engineer-anything/SKILL.md) | Take apart apps, binaries, firmware and web pages to see how they work. Needs the [REA](https://github.com/morluto/rea) MCP server installed first | [REA](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
 
 ## Credits and licenses
 
-These skills come from their original authors and keep their licenses:
+Thanks to the authors and maintainers credited above. Bundled license notices are linked here for convenience. See the source repository for any additional terms or attribution.
 
-- Superpowers by Jesse Vincent, MIT (`licenses/superpowers-MIT.txt`)
-- Ponytail by DietrichGebert, MIT (`licenses/ponytail-MIT.txt`)
-- animate by Emil Kowalski, MIT; better-ui by Jakub Krehel, MIT (license in each folder)
-- impeccable, Apache 2.0
-- reverse-engineer-anything from [morluto/rea](https://github.com/morluto/rea), MIT
-- frontend-design, skill-creator, mcp-builder, webapp-testing and doc-coauthoring from Anthropic's public skills repo, Apache 2.0
-- interactive-math-tutor, design-hillclimb, relentless-goal and life-audit-interview were written for personal use and are shared as is
+- [Superpowers MIT notice](licenses/superpowers-MIT.txt)
+- [Ponytail MIT notice](licenses/ponytail-MIT.txt)
+- MIT notices for [animate](skills/animate/LICENSE) and [better-ui](skills/better-ui/LICENSE)
+- Apache 2.0 notices for [frontend-design](skills/frontend-design/LICENSE.txt), [skill-creator](skills/skill-creator/LICENSE.txt), [mcp-builder](skills/mcp-builder/LICENSE.txt), and [webapp-testing](skills/webapp-testing/LICENSE.txt)
+- Upstream license files for [Impeccable](https://github.com/pbakaus/impeccable/blob/main/LICENSE), [REA](https://github.com/morluto/rea/blob/main/LICENSE), [yeschef](https://github.com/spheritual/yeschef/blob/main/LICENSE), and [jmo-skills](https://github.com/23jmo/jmo-skills/blob/main/LICENSE)
