@@ -1,6 +1,8 @@
 # skill-pack
 
-A hand-picked set of agent skills for Claude Code, Codex, Google Antigravity and OpenCode. Each folder in `skills/` is one skill with a `SKILL.md`.
+I use this to set up a fresh agent with the skills I reach for regularly. I figured it might be useful to share, so here it is.
+
+Each folder in `skills/` is one skill with a `SKILL.md`.
 
 ## Install
 
@@ -129,7 +131,6 @@ Each skill name opens the copy included here. The source column links to the ups
 | [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
 | [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
 | [`relentless-goal`](skills/relentless-goal/SKILL.md) | Keep working on a long goal until it is actually finished and verified | Built by Lucas Flowers |
-| [`life-audit-interview`](skills/life-audit-interview/SKILL.md) | A guided interview over a few sittings to sort out goals and direction | Made for personal use |
 
 ### Build your own tools
 | Skill | Use it for | Source |
