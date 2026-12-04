@@ -124,7 +124,7 @@ Each skill name opens the copy included here. The source column links to the ups
 ### Study, writing and planning
 | Skill | Use it for | Source |
 |---|---|---|
-| [`interactive-math-tutor`](skills/interactive-math-tutor/SKILL.md) | Step-by-step tutoring in any subject, practice on paper, mock exams, tracking weak spots | Made for personal use · [Related version in Study Skills](https://github.com/lflowers01/study-skills/tree/main/skills/interactive-math-tutor) |
+| [`interactive-math-tutor`](skills/interactive-math-tutor/SKILL.md) | Step-by-step tutoring in any subject, practice on paper, mock exams, tracking weak spots | Built by Lucas Flowers · [Related version in Study Skills](https://github.com/lflowers01/study-skills/tree/main/skills/interactive-math-tutor) |
 | [`ste`](skills/ste/SKILL.md) | Rewrite a confusing explanation in clear, plain technical English | [spheritual/yeschef](https://github.com/spheritual/yeschef/tree/main/.claude/skills/ste) |
 | [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
 | [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
