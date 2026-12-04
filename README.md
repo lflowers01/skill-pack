@@ -118,7 +118,7 @@ Each skill name opens the copy included here. The source column links to the ups
 | [`frontend-design`](skills/frontend-design/SKILL.md) | A distinctive look instead of a generic template | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |
 | [`better-ui`](skills/better-ui/SKILL.md) | Exact values for radius, shadows, icons and motion | [Jakub Krehel](https://github.com/jakubkrehel/skills/tree/main/skills/better-ui) |
 | [`animate`](skills/animate/SKILL.md) | Build an animation that feels right | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/animate) |
-| [`design-hillclimb`](skills/design-hillclimb/SKILL.md) | Screenshot, grade and improve a UI in measured rounds | Made for personal use |
+| [`design-hillclimb`](skills/design-hillclimb/SKILL.md) | Screenshot, grade and improve a UI in measured rounds | Adapted and built by Lucas Flowers · Uses [Impeccable](https://github.com/pbakaus/impeccable) |
 | [`webapp-testing`](skills/webapp-testing/SKILL.md) | Test a local web app with Playwright | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) |
 
 ### Study, writing and planning
@@ -128,7 +128,7 @@ Each skill name opens the copy included here. The source column links to the ups
 | [`ste`](skills/ste/SKILL.md) | Rewrite a confusing explanation in clear, plain technical English | [spheritual/yeschef](https://github.com/spheritual/yeschef/tree/main/.claude/skills/ste) |
 | [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
 | [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
-| [`relentless-goal`](skills/relentless-goal/SKILL.md) | Keep working on a long goal until it is actually finished and verified | Made for personal use |
+| [`relentless-goal`](skills/relentless-goal/SKILL.md) | Keep working on a long goal until it is actually finished and verified | Built by Lucas Flowers |
 | [`life-audit-interview`](skills/life-audit-interview/SKILL.md) | A guided interview over a few sittings to sort out goals and direction | Made for personal use |
 
 ### Build your own tools
