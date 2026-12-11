@@ -17,6 +17,14 @@ Keep these facts in one record; equivalent native fields are fine:
 - For an unfinished handoff, the stopping audit: attempted actions, verified blocker per remaining requirement, and relevant alternatives exhausted or still available. Do not record completion while any required method remains unverified.
 - Artifact paths and current revision/time; never credentials or session tokens.
 
+## Optional Deep Optimize fields
+
+Use the same checkpoint. Missing fields in an older checkpoint do not invalidate it or activate this mode. When explicitly activating it, reuse comparable evidence rather than restarting.
+
+- Baseline and best verified revision, measurement/rubric, tested scope, budget, threshold, guardrails and evidence.
+- Remaining credible candidates: mechanism, plausible gain or uncertainty, cheapest decisive test, and disposition (tested, ruled out, or unresolved).
+- Skeptical check, stop decision, and exact next test or reopening condition. Reuse the current next-action field where possible.
+
 Suggested states: `active`, `waiting`, `needs_input`, `paused`, `complete`. Native host states take precedence; map the gate honestly to its supported state rather than inventing a status API. Only user instruction creates a paused state. Waiting must identify an actual job or registered continuation. If the host uses `blocked`, preserve its required evidence and recurrence rules.
 
 Concrete example, with illustrative evidence rather than a live task:

@@ -130,7 +130,7 @@ Each skill name opens the copy included here. The source column links to the ups
 | [`ste`](skills/ste/SKILL.md) | Rewrite a confusing explanation in clear, plain technical English | [spheritual/yeschef](https://github.com/spheritual/yeschef/tree/main/.claude/skills/ste) |
 | [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
 | [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
-| [`relentless-goal`](skills/relentless-goal/SKILL.md) | Keep working on a long goal until it is actually finished and verified | Built by Lucas Flowers |
+| [`relentless-goal`](skills/relentless-goal/SKILL.md) | Drive a long goal to verified completion; on deep or 100× requests, test alternatives and justify stopping | Built by Lucas Flowers |
 
 ### Build your own tools
 | Skill | Use it for | Source |

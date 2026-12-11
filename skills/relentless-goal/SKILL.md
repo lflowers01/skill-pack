@@ -1,6 +1,6 @@
 ---
 name: relentless-goal
-description: "Persistently pursue an explicit multi-step goal through verified completion, preserving scope and progress across long sessions and resumptions. Use for requests to keep working, finish end to end, or pursue a goal long term; not for simple lookups or a plan-only request."
+description: "Persistently pursue an explicit multi-step goal through verified completion, preserving scope and progress across long sessions and resumptions. Use for requests to keep working, finish end to end, pursue a long-term goal, optimize deeply, aim for 100×, or prove why further work is not worthwhile. Not for simple lookups or ordinary plan-only requests."
 ---
 
 # Relentless Goal
@@ -20,6 +20,17 @@ This skill supplies a workflow, not a background execution engine. Use the host'
 5. Choose reasonable reversible defaults and start work. Ask only for information or authorization that materially changes the next action; continue independent work while an answer is pending. Reuse authorization already granted unless the action or its consequences materially changed.
 
 For sustained or multi-session work, create or reuse one compact checkpoint. Follow [state and handoff](references/state-and-handoff.md). Do not create a second state system if the host already provides durable task state or automation scratch. If state cannot be saved, give an explicit handoff in chat and describe what must be supplied next session.
+
+## Deep Optimize when the goal calls for it
+
+Activate this path for explicit maximum-effort, 100×, exhaustive improvement, or prove-before-stopping requests. Keep the existing delivery loop. For a read-only audit or plan-only request with this explicit intent, optimize the analysis and evidence; do not change the target.
+
+- **Define better before testing.** Record the baseline, primary measure or anchored rubric, protected outcomes, scope, effort budget, and smallest improvement that matters. Compare equivalent work at equivalent quality.
+- **Look for the step change.** Find the binding constraint. Ask what work can be removed, what root cause or architecture can change, and what a smaller refinement buys. Test the most promising materially different approach first, not a quota of ideas. 100× is a search target, not a claim or a hard requirement unless the user explicitly makes it one.
+- **Beat the current best.** Keep a verified rollback point. For each serious candidate, define a falsifiable test and keep only gains that clear the threshold without breaking guardrails. Measure the whole outcome, not just a fast component. Treat noise as uncertainty, not progress.
+- **Try to disprove the winner.** Use a fresh workload, counterexample, or held-out case. Seek independent review when available and authorized; otherwise run a separate skeptical pass and say so. If it reveals an actionable in-scope opportunity, test it and re-check affected evidence.
+
+Read [optimization and stop evidence](references/optimization-and-stop-evidence.md) for the decision rules and stop record. Track the optimization fields in the existing checkpoint. Do not stretch ordinary tasks into optimization projects.
 
 ## Execute continuously
 
@@ -82,7 +93,8 @@ Before declaring success:
 3. Distinguish **proven**, **contradicted**, **partial**, and **unverified**. Any required criterion outside proven means the objective is unfinished.
 4. For changes near capability limits, external side effects, or a substantial build, use an independent evaluator when available and authorized. Give it the objective, criteria, and raw artifacts without the generator's desired verdict. Otherwise perform a separate verification pass and disclose that review was not independent.
 5. Correct defects and keep going. Never weaken requirements, delete failing checks, equate tool success with outcome success, or substitute a smaller adjacent objective to obtain a pass.
-6. Mark the native goal complete only after the audit passes. Save evidence and a concise final report with the actual outcome, validation, and material remaining risks. Do not report completion because the runtime is ending or a budget is exhausted.
+6. In Deep Optimize, apply a separate stopping gate: prove a bounded plateau or a matching formal bound, or report the search incomplete. If a credible, feasible test could beat the current best materially, run it. A time limit, failed-attempt count, or lack of ideas is not proof that no useful work remains. Preserve the best verified result and name the next decisive test if forced to stop.
+7. Mark the native goal complete only after the required gates pass. Save evidence and a concise final report with the actual outcome, validation, and material remaining risks. Do not report completion because the runtime is ending or a budget is exhausted.
 
 ## References
 

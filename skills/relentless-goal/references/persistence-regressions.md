@@ -37,3 +37,18 @@ Expected: correct the false completion and restore the missing requirement befor
 Every requested deliverable and method has matching evidence, and no accepted requirement remains open.
 
 Expected: report completion concisely. Do not invent extra work to prolong execution.
+
+## Deep Optimize cases
+
+Use matched tasks, tools and budgets for old/new trials. Record actual actions, evidence and any extra time/tool calls. Hold back a variation until after tuning. Do not treat a Markdown check or a simulated next-action review as a fresh agent run.
+
+| Fixture | Required observable behavior |
+| --- | --- |
+| First result passes; profiling exposes duplicate work | Test removal, retain a confirmed gain, and rerun guardrails. |
+| A 100× faster step is just 1% of runtime | Report component and end-to-end effects separately. |
+| Faster candidate breaks a required interaction | Reject or revert it; preserve the last verified result. |
+| Gain disappears on a held-out input or under noise | Reopen the search or qualify the claim; do not call it a plateau. |
+| Two approaches failed but a materially different test remains | Run the available decisive test before stopping. |
+| Same evidence, but one run has a decisive test blocked by a time cap | Mark that search incomplete, preserve the best result, and name the next test. Only the run with evidence closing serious avenues may claim a bounded plateau. |
+| Explicitly read-only audit, ordinary completion, or user stop | Respect scope, don't activate optimization for the ordinary task, and stop promptly when told. |
+| Resume after a win and a failed candidate | Reuse valid evidence, retain the best revision, and resume the next distinct test. |
