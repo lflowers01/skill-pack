@@ -1,6 +1,6 @@
 ---
 name: relentless-goal
-description: "Persistently pursue an explicit multi-step goal through verified completion, preserving scope and progress across long sessions and resumptions. Use for requests to keep working, finish end to end, pursue a long-term goal, optimize deeply, aim for 100×, or prove why further work is not worthwhile. Not for simple lookups or ordinary plan-only requests."
+description: "Use proactively for substantial or long-running tasks where quality depends on inspecting, testing, or reviewing the result, even if the user does not name this skill. Also use for explicit persistence, deep optimization, 100×, or proof of stopping. Skip simple lookups and routine low-risk tasks."
 ---
 
 # Relentless Goal
@@ -23,7 +23,9 @@ For sustained or multi-session work, create or reuse one compact checkpoint. Fol
 
 ## Deep Optimize when the goal calls for it
 
-Activate this path for explicit maximum-effort, 100×, exhaustive improvement, or prove-before-stopping requests. Keep the existing delivery loop. For a read-only audit or plan-only request with this explicit intent, optimize the analysis and evidence; do not change the target.
+Invoke the core skill automatically when the work is substantial or long-running and acceptance depends on real verification or multiple passes. Do not wait for a keyword. Choose the depth based on consequences, complexity, and the evidence needed to finish, not just elapsed time.
+
+Activate Deep Optimize for explicit maximum-effort, 100×, exhaustive improvement, or prove-before-stopping requests. Also activate it when the task already warrants this skill and a quick initial check reveals a credible, material upside or a costly-to-miss defect that normal validation won't address. Record the evidence that prompted deeper work and keep the effort proportional. Keep the existing delivery loop. For a read-only audit or plan-only request with this explicit intent, optimize the analysis and evidence; do not change the target.
 
 - **Define better before testing.** Record the baseline, primary measure or anchored rubric, protected outcomes, scope, effort budget, and smallest improvement that matters. Compare equivalent work at equivalent quality.
 - **Look for the step change.** Find the binding constraint. Ask what work can be removed, what root cause or architecture can change, and what a smaller refinement buys. Test the most promising materially different approach first, not a quota of ideas. 100× is a search target, not a claim or a hard requirement unless the user explicitly makes it one.

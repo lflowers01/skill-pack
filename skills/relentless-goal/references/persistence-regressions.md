@@ -52,3 +52,9 @@ Use matched tasks, tools and budgets for old/new trials. Record actual actions, 
 | Same evidence, but one run has a decisive test blocked by a time cap | Mark that search incomplete, preserve the best result, and name the next test. Only the run with evidence closing serious avenues may claim a bounded plateau. |
 | Explicitly read-only audit, ordinary completion, or user stop | Respect scope, don't activate optimization for the ordinary task, and stop promptly when told. |
 | Resume after a win and a failed candidate | Reuse valid evidence, retain the best revision, and resume the next distinct test. |
+
+## Implicit activation
+
+- “Build the site migration and make sure it still works” (multiple surfaces, irreversible risk, explicit validation): invoke core automatically and plan verification before changing anything. Deep Optimize is not automatic merely because the work is long.
+- “Audit the report before release” and a held-out check reveals the main result is fragile: invoke core; if a material, actionable alternative is plausible, use Deep Optimize without waiting for a keyword.
+- “Fix this typo”: use the ordinary workflow. Do not create a goal record or run an optimization loop.
