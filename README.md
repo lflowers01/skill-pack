@@ -131,6 +131,33 @@ Each skill name opens the copy included here. The source column links to the ups
 | [`doc-coauthoring`](skills/doc-coauthoring/SKILL.md) | Write specs, proposals and docs together, section by section | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
 | [`interview`](skills/interview/SKILL.md) | Get interviewed in depth to turn an idea into a detailed spec | [Matching version in 23jmo/jmo-skills](https://github.com/23jmo/jmo-skills/tree/main/skills/interview) · [Thariq’s earlier prompt](https://x.com/trq212/status/2005315279455142243) |
 | [`relentless-goal`](skills/relentless-goal/SKILL.md) | Automatically use for substantial work that needs verification; go deeper on 100× requests or when evidence points to a meaningful gain | Built by Lucas Flowers |
+| [`zerg`](skills/zerg/SKILL.md) | Coordinate parallel subagent waves, candidate tournaments and blind verification passes | Built by Lucas Flowers |
+| [`deep-research`](skills/deep-research/SKILL.md) | Run multi-source research across parallel investigators and synthesize a cited report | [Anthropic](https://github.com/anthropics/skills) |
+
+### Review, verification and prompt tools (pstack)
+| Skill | Use it for | Source |
+|---|---|---|
+| [`sharpen`](skills/sharpen/SKILL.md) | Deepen a prompt before running it without expanding scope | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`reframe`](skills/reframe/SKILL.md) | Find the expert terms and neighboring-field analogies for an unnamed problem | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/reframe) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`how`](skills/how/SKILL.md) | Walk through how a subsystem works and where new code belongs | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/how) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`why`](skills/why/SKILL.md) | Look up design rationale and past tradeoffs from git history and PRs | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/why) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`teach`](skills/teach/SKILL.md) | Explain a change or subsystem plainly by combining `how` and `why` | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/teach) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`ketchup`](skills/ketchup/SKILL.md) | Catch up on what changed in a chat since your last message and list open decisions | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/ketchup) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`architect`](skills/architect/SKILL.md) | Sketch types, signatures and module boundaries before writing code | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/architect) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`figure-it-out`](skills/figure-it-out/SKILL.md) | Build an auditable hypothesis-driven playbook for large or cross-cutting work | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/figure-it-out) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`blast-radius`](skills/blast-radius/SKILL.md) | Trace what a change could break beyond the diff and prove the safety claim by running code | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`benchmark-checklist`](skills/benchmark-checklist/SKILL.md) | Audit a performance measurement against 7 checks before reporting or acting on it | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/benchmark-checklist) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`interrogate`](skills/interrogate/SKILL.md) | Run adversarial review where only findings backed by a runnable check survive | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/interrogate) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`create-verification-skill`](skills/create-verification-skill/SKILL.md) | Generate a repo-local skill that drives and verifies your app the way a user does | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`create-formal-verification-skill`](skills/create-formal-verification-skill/SKILL.md) | Generate a repo-local formal verification skill (TLA+, SMT or proof assistant) for high-risk invariants | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/create-formal-verification-skill) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`statechart`](skills/statechart/SKILL.md) | Model-check TLA+ specs with TLC or audit Lean 4 proofs and render Mermaid diagrams | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`unslop`](skills/unslop/SKILL.md) | Strip AI writing tells from prose | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`deslop`](skills/deslop/SKILL.md) | Remove AI-generated code clutter and clean up code style | [Cursor · cursor-team-kit](https://github.com/cursor/plugins) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`no-comments`](skills/no-comments/SKILL.md) | Run a read-only comment audit (`references/comment-sicko.md`), fix workarounds and encode constraints | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/no-comments) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`reflect`](skills/reflect/SKILL.md) | Mine the current session transcript for durable lessons and propose skill edits | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/reflect) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`correct`](skills/correct/SKILL.md) | Turn repeated agent mistakes into architectural, type, lint or test checks | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`no-prose`](skills/no-prose/SKILL.md) | Audit agent-facing markdown, replace enforceable rules with checks and prune weak prose | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/no-prose) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
+| [`show-me-your-work`](skills/show-me-your-work/SKILL.md) | Keep an append-only TSV decision trail with cross-platform logging (`scripts/log.py` and `scripts/log.sh`) | [Lauren Tan · pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/show-me-your-work) · [pstack-claude](https://github.com/michael-denyer/pstack-claude) |
 
 ### Build your own tools
 | Skill | Use it for | Source |
@@ -145,6 +172,8 @@ Thanks to the authors and maintainers credited above. Bundled license notices ar
 
 - [Superpowers MIT notice](licenses/superpowers-MIT.txt)
 - [Ponytail MIT notice](licenses/ponytail-MIT.txt)
+- [pstack MIT notice](licenses/pstack-MIT.txt)
+- [cursor-team-kit MIT notice](licenses/cursor-team-kit-MIT.txt)
 - MIT notices for [animate](skills/animate/LICENSE) and [better-ui](skills/better-ui/LICENSE)
 - Apache 2.0 notices for [frontend-design](skills/frontend-design/LICENSE.txt), [skill-creator](skills/skill-creator/LICENSE.txt), [mcp-builder](skills/mcp-builder/LICENSE.txt), and [webapp-testing](skills/webapp-testing/LICENSE.txt)
 - Upstream license files for [Impeccable](https://github.com/pbakaus/impeccable/blob/main/LICENSE), [REA](https://github.com/morluto/rea/blob/main/LICENSE), [yeschef](https://github.com/spheritual/yeschef/blob/main/LICENSE), and [jmo-skills](https://github.com/23jmo/jmo-skills/blob/main/LICENSE)
